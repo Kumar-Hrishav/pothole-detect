@@ -1,0 +1,22 @@
+# Python virtual environment
+venv/
+pothole_cv/
+
+# Datasets - these are too large for Git
+data/
+Pothole-Detection--2/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Trained models and runs
+runs/
+
+# Outputs
+outputs/
+
+# System files
+.DS_Store
+
+Miniconda3-latest-MacOSX-arm64.sh

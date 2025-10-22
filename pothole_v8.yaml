@@ -1,0 +1,13 @@
+# Dataset Configuration File
+
+# Path to training images folder
+train: ./data/train/images
+
+# Path to validation images folder
+val: ./data/valid/images
+
+# Number of classes (we only have one: pothole)
+nc: 1
+
+# Class names
+names: ['pothole']
